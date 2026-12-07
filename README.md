@@ -1,10 +1,9 @@
 ## Hi there 👋
 ## This is Jimmy's account(陈卓恒)
-Currently studying as a computer science major at GDUT
+Currently Master in UM
 
 ## 💻 I’m currently working on ...
-1. implementation of machine learning on medical imaging
-2. iOS app
+1. larping
 
 ## 🧩 Things I like to do at my free time ...
 1. Archery 🏹 (currently preparing for a event)
